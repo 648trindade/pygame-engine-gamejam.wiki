@@ -1,3 +1,5 @@
+![logo](gamejam.png)
+
  * [**Pygame Website**](http://www.pygame.org)
  * [**Python Website**](http://www.python.org)
 
