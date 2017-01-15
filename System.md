@@ -157,6 +157,13 @@ Substitui a cena atualmente no topo da pilha pela cena `scene` fornecida. Retorn
 
 ***
 
+### `System.get_events`
+`System.get_events()` -> `list`
+
+Retorna uma **cópia** da fila de eventos ocorridos no último frame. Seu uso é importante pelos componentes do jogo[¹](#sugest%C3%B5es).
+
+***
+
 ### `System.get_mouse_pos`
 `System.get_mouse_pos()` -> `Point`
 
