@@ -175,3 +175,24 @@ Retorna a posição do mouse relativa a tela do jogo.
 `System.get_mouse_move()` -> `Point`
 
 Retorna a movimentação relativa do mouse no último _frame_, relativa a tela do jogo.
+
+***
+
+### `System.get_animation`
+`System.get_animation(image, name)` -> `dict`
+
+Retorna um dicionário com os _tiles_ e o tempo de cada _tile_ para a animação de nome `name` oriunda da textura `image`.
+
+***
+
+### `System.load_assets`
+`System.load_assets(name)` -> `None`
+
+Carrega todos os recursos para uma cena de nome `name` do jogo. Os recursos para essa cena devem estar dentro de pastas com o mesmo nome da cena, dentro das respectivas pastas de recurso.
+
+***
+
+### `System.unload_assets`
+`System.unload_assets(name)` -> `None`
+
+Desarrega todos os recursos para uma cena de nome `name` do jogo. Os recursos para essa cena devem estar dentro de pastas com o mesmo nome da cena, dentro das respectivas pastas de recurso.
