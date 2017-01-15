@@ -41,21 +41,21 @@ A classe `Scene` encarrega-se de:
 
 # Métodos de `Scene`
 ### Lista de métodos:
- * [`Scene](#scene)
- * [`Scene.start](#scenestart)
- * [`Scene.resume](#sceneresume)
- * [`Scene.pause](#scenepause)
- * [`Scene.finish](#scenefinish)
- * [`Scene.run](#scenerun)
- * [`Scene.update](#sceneupdate)
- * [`Scene.render](#scenerender)
- * [`Scene.get_gos_with_tag](#sceneget_gos_with_tag)
- * [`Scene.get_nearest_go](#sceneget_nearest_go)
- * [`Scene.get_gos_in_range](#sceneget_gos_in_range)
- * [`Scene.is_new](#sceneis_new)
- * [`Scene.is_finished](#sceneis_finished)
- * [`Scene.is_running](#sceneis_running)
- * [`Scene.is_paused](#sceneis_paused)
+ * [`Scene`](#scene)
+ * [`Scene.start`](#scenestart)
+ * [`Scene.resume`](#sceneresume)
+ * [`Scene.pause`](#scenepause)
+ * [`Scene.finish`](#scenefinish)
+ * [`Scene.run`](#scenerun)
+ * [`Scene.update`](#sceneupdate)
+ * [`Scene.render`](#scenerender)
+ * [`Scene.get_gos_with_tag`](#sceneget_gos_with_tag)
+ * [`Scene.get_nearest_go`](#sceneget_nearest_go)
+ * [`Scene.get_gos_in_range`](#sceneget_gos_in_range)
+ * [`Scene.is_new`](#sceneis_new)
+ * [`Scene.is_finished`](#sceneis_finished)
+ * [`Scene.is_running`](#sceneis_running)
+ * [`Scene.is_paused`](#sceneis_paused)
 
 ***
 
