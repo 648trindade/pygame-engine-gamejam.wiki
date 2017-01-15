@@ -1,5 +1,3 @@
-# Pygame Engine for GameJam Wiki
-
 Aqui você encontrará a documentação necessária e conselhos para se usar a wiki.
 Para seu funcionamento você precisará das seguintes dependências:
 
