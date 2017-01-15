@@ -19,6 +19,10 @@ A classe `Scene` encarrega-se de:
 
 # Sugestões
 
+Uma dica para usar corretamente o método `update` em classes derivadas é chamá-lo primeiro. Ao contrário do método `start`, que o aconselhável é chamá-lo por último na classe derivada para garantir que todos os objetos de jogos foram exportados para o gerenciador de camadas corretamente.
+
+Se desejar compartilhar alguns `GameObject` e demais valores entre cenas, você pode usar o campo `'shared'` do `game_data`. Uma dica é que esse campo seja um dicionário e que a próxima cena tenha ciência de como extrair os dados corretamente. Uma dica é atribuir isso no método `finish`. Para tal, a classe derivada deve ter algum atributo que armazene o dicionário `game_data` para posterior edição.
+
 # Variáveis Estáticas
 
 | Variável               | Tipo  | Descrição |
