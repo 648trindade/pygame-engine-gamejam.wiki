@@ -3,11 +3,9 @@ A classe `System` encarrega-se de gerenciar toda a parte essencial da engine, in
  * Criar **janela** e **tela** e gerenciar suas proporções
  * Gerenciar a pilha de cenas, permitindo operações de acesso (exclusão, inserção e troca) e trocas de contexto em tempo de execução (basicamente trocar de uma cena para outra).
  * Armazenar as instâncias dos gerenciadores de recursos (texturas, fontes e sons).
- * Armazenar uma cópia dos eventos do _frame_ atual.[¹](#1)
+ * Armazenar uma cópia dos eventos do _frame_ atual.[¹](#sugest%C3%B5es)
  * Fornecer métodos para desenhar texturas, formas geométricas e textos na **tela**.
  * Fornecer métodos para obter movimentação e posição do mouse traduzidos para coordenada de **tela**.
-
-Você provavelmente irá querer que o jogo possua apenas **uma** instância de `System`. Muito provavelmente localizada em um arquivo _main.py_. Múltiplas instâncias de `System` podem levar a redundância de dados.
 
 ## Menu
  * [Sugestões](#sugest%C3%B5es)
@@ -18,6 +16,10 @@ Você provavelmente irá querer que o jogo possua apenas **uma** instância de `
 ***
 
 # Sugestões
+
+Você provavelmente irá querer que o jogo possua apenas **uma** instância de `System`. Muito provavelmente localizada em um arquivo _main.py_. Múltiplas instâncias de `System` podem levar a redundância de dados.
+
+O fato de `System` angariar os eventos ocorridos no _frame_ tem uma importância crucial: a fila de eventos do pygame é esvaziada no primeiro acesso ao método `pygame.event.get`. Logo, múltiplos `GameObject`s e `Scene`s não conseguiriam todos os eventos ao chamar diversas vezes o método no mesmo _frame_. Para conseguir uma cópia dos eventos, deve-se acessar o método [`get_events`](#systemget_events) desta classe. 
 
 # Variáveis Globais
 
