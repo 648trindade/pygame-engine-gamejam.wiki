@@ -45,6 +45,7 @@ O fato de `System` angariar os eventos ocorridos no _frame_ tem uma importância
 | `System.events`      | `list` | Lista de eventos do frame atual. Seu acesso deve ser obtido indiretamente através do metodo [`get_events`](#systemgetevents). |
 | `System.camera`      | `pygame.Rect` | Retângulo relativo à posição e ao tamanho da câmera no jogo. |
 | `System.textures`    | [`Texture`](Texture) | Instância do gerenciador de texturas. |
+| `System.texturespecs`    | [`Texture`](Texture) | Instância do gerenciador de especificações de textura. |
 | `System.fonts`       | [`Font`](Font) | Instância do gerenciador de fontes. |
 | `System.clock`       | `pygame.time.Clock` | Instância do controlador de tempo do jogo. Garante o FPS menor ou igual a 60. |
 | `System.delta_time` | `int` | tempo em milisegundos gastos no último frame. | 
@@ -65,6 +66,9 @@ O fato de `System` angariar os eventos ocorridos no _frame_ tem uma importância
  * [`System.get_events`](#systemget_events)
  * [`System.get_mouse_pos`](#systemget_mouse_pos)
  * [`System.get_mouse_move`](#systemget_mouse_move)
+ * [`System.get_animation`](#systemget_animation)
+ * [`System.load_assets`](#systemload_assets)
+ * [`System.unload_assets`](#systemunload_assets)
 
 ***
 
